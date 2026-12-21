@@ -393,13 +393,13 @@ footer{padding:60px 0 80px;color:var(--dim);font-size:13px;border-top:1px solid 
       </article>
 
       <article class="spec rv">
-        <div class="who">Horizon Europe · via GDSI</div>
+        <div class="who">Horizon Europe · independent consultancy</div>
         <h3>Delivery under EU programme rules</h3>
-        <div class="stage"><figure class="float b hot" data-ar="1.493"><img loading="lazy" decoding="async" src="assets/a-gdsi-hub.jpg" alt="Delegation data hub"></figure><figure class="float o hot" data-ar="1.984"><img loading="lazy" decoding="async" src="assets/a-gdsi-plan.jpg" alt="Programme content architecture, redrawn"></figure><figure class="float g hot" data-ar="1.242"><img loading="lazy" decoding="async" src="assets/a-gdsi-conf.jpg" alt="Programme event material for an EU delegation"></figure><figure class="float b hot" data-ar="1"><img loading="lazy" decoding="async" src="assets/a-gdsi-youth.jpg" alt="Programme campaign material for an EU delegation"></figure><div class="flowpanel wp"></div></div>
+        <div class="stage"><figure class="float b hot" data-ar="1.493"><img loading="lazy" decoding="async" src="assets/a-dc-hub.jpg" alt="Delegation data hub"></figure><figure class="float o hot" data-ar="1.984"><img loading="lazy" decoding="async" src="assets/a-dc-plan.jpg" alt="Programme content architecture, redrawn"></figure><figure class="float g hot" data-ar="1.242"><img loading="lazy" decoding="async" src="assets/a-dc-conf.jpg" alt="Programme event material for an EU delegation"></figure><figure class="float b hot" data-ar="1"><img loading="lazy" decoding="async" src="assets/a-dc-youth.jpg" alt="Programme campaign material for an EU delegation"></figure><div class="flowpanel wp"></div></div>
         <dl>
           <dt>Was</dt><dd>Twenty to thirty experts of input per document, and a committee with an afternoon to decide.</dd>
           <dt>Built</dt><dd>The <b>organisational and technical pipeline</b> behind the analysis: how material moves, who decides and on what, delivered under the programme's ethics and data-governance rules.</dd>
-          <dt>Runs</dt><dd>The GDSI project team, under Horizon Europe rules. My role: AI Expert, subcontracted.</dd>
+          <dt>Runs</dt><dd>The project team, under Horizon Europe rules. My role: AI Expert, subcontracted.</dd>
         </dl>
         <div class="out">Ethics-by-Design as part of the deliverable<a class="go" href="https://www.behance.net/gallery/254655693/EU-Public-Diplomacy-a-programme-in-three-spreads" target="_blank" rel="noopener">Case →</a></div>
       </article>
@@ -463,14 +463,14 @@ footer{padding:60px 0 80px;color:var(--dim);font-size:13px;border-top:1px solid 
       </article>
 
       <article class="pcard wide rv">
-        <div class="metric">19/19 cited · 0 invented · 8/9 traps refused</div>
+        <div class="metric">18/19 cited · 0 invented · 9/9 traps refused</div>
         <div class="win">
           <div class="bar"><i></i><i></i><i></i><span>vault-rag — cite or refuse</span></div>
           <div class="shot"><img loading="lazy" decoding="async" src="assets/w-vaultrag.jpg" alt="A local RAG answering a question in Russian with three note ids as sources, then refusing a question the notes do not answer"></div>
         </div>
         <div class="pbody">
           <h3>vault-rag — local RAG that cites or refuses</h3>
-          <p>Ask a folder of markdown notes a question and every claim comes back with the id of the note it came from, or a plain NOT_IN_NOTES. Hybrid BM25 and bge-m3 retrieval fused by RRF, an evidence gate that stops off-topic questions before any model runs, and a check that every citation was in the context actually sent. Measured on 28 questions with traps: 19 of 19 answered with the right note cited, no invented citations, 8 of 9 traps refused. The one miss is written up, not hidden.</p>
+          <p>Ask a folder of markdown notes a question and every claim comes back with the id of the note it came from, or a plain NOT_IN_NOTES. Hybrid BM25 and bge-m3 retrieval fused by RRF, an evidence gate that stops off-topic questions before any model runs, and a check that every citation was in the context actually sent. Measured on 28 questions with traps: 18 of 19 answered with the right note cited, no invented citations, 9 of 9 traps refused. The one miss is written up, not hidden.</p>
           <div class="tags"><span class="tag">RAG</span><span class="tag">bge-m3</span><span class="tag">Ollama</span><span class="tag">Evaluation</span><span class="tag">Offline</span></div>
           <div class="plinks"><a href="https://github.com/karusrus/vault-rag" target="_blank" rel="noopener">Repository →</a></div>
         </div>
@@ -491,16 +491,16 @@ footer{padding:60px 0 80px;color:var(--dim);font-size:13px;border-top:1px solid 
       </article>
 
       <article class="pcard rv">
-        <div class="metric">1,202 CVs · 77 ms · offline</div>
+        <div class="metric">~17,000 profiles · in use · client's own server</div>
         <div class="win">
-          <div class="bar"><i></i><i></i><i></i><span>resume-lab — 1,202 CVs, nothing leaves the machine</span></div>
+          <div class="bar"><i></i><i></i><i></i><span>resume-lab — in use at a development consultancy</span></div>
           <div class="shot"><img loading="lazy" decoding="async" src="assets/w-resumelab-dark.jpg" alt="The CV archive drawn as islands: 1,202 CVs in 19 clusters, all offline"></div>
         </div>
         <div class="pbody">
-          <h3>Privacy-first local-LLM CV evaluation</h3>
-          <p>A consultancy staffs tenders from an archive nobody can read. This turns it into islands you can see, then answers a requirement list in plain language or straight from the terms of reference — every requirement backed by a quote from the CV, re-read by a second model. Vectors on the machine, no data leaving the building.</p>
-          <div class="tags"><span class="tag">bge-m3</span><span class="tag">llama.cpp</span><span class="tag">cosmos.gl</span><span class="tag">Offline</span></div>
-          <div class="plinks"><span style="color:#96a1b3;font-size:13px">Walkthrough on request · demo data is an open dataset, not client data</span></div>
+          <h3>Expert search on the client's own server</h3>
+          <p>A consultancy staffs tenders from an archive nobody can read. This turns it into islands you can see, then answers a requirement list in plain language or straight from the terms of reference — every requirement backed by a quote from the CV, re-read by a second model. Now in daily use at a development consultancy, on a cloud server in the EU rented in the client's name: about 17,000 expert profiles on an encrypted volume, the models on the same machine, no CV text sent to an outside AI service.</p>
+          <div class="tags"><span class="tag">bge-m3</span><span class="tag">Qwen3 4B</span><span class="tag">llama.cpp reranker</span><span class="tag">cosmos.gl</span><span class="tag">EU cloud</span></div>
+          <div class="plinks"><span style="color:#96a1b3;font-size:13px">Walkthrough on request · screens show an open dataset, not client data</span></div>
         </div>
       </article>
 
@@ -571,9 +571,9 @@ footer{padding:60px 0 80px;color:var(--dim);font-size:13px;border-top:1px solid 
       </article>
 
       <article class="spec lean rv">
-        <div class="who">Curvature · GDSI · Exness · DexTools</div>
+        <div class="who">Curvature · Independent consultancy · Exness · DexTools</div>
         <h3>Decision material for committees</h3>
-        <div class="stage"><figure class="float b hot" data-ar="1.526"><img loading="lazy" decoding="async" src="assets/a-doc-gdsi.jpg" alt="Strategic communication plan for an EU delegation"></figure><figure class="float g hot" data-ar="1.406"><img loading="lazy" decoding="async" src="assets/a-doc-exness.jpg" alt="Partner brochure: the numbers a decision is argued from"></figure><figure class="float o" data-ar="2.054"><img loading="lazy" decoding="async" src="assets/a-doc-dextools.jpg" alt="DexTools dashboard audit, reviewed screen by screen"></figure><figure class="float tag b" data-ar="1.15"><figcaption><b>20–30</b><span>experts → one document</span></figcaption></figure><div class="flowpanel" data-flow="30 experts,structure,review,decision" data-gate="2"></div></div>
+        <div class="stage"><figure class="float b hot" data-ar="1.526"><img loading="lazy" decoding="async" src="assets/a-doc-dc.jpg" alt="Strategic communication plan for an EU delegation"></figure><figure class="float g hot" data-ar="1.406"><img loading="lazy" decoding="async" src="assets/a-doc-exness.jpg" alt="Partner brochure: the numbers a decision is argued from"></figure><figure class="float o" data-ar="2.054"><img loading="lazy" decoding="async" src="assets/a-doc-dextools.jpg" alt="DexTools dashboard audit, reviewed screen by screen"></figure><figure class="float tag b" data-ar="1.15"><figcaption><b>20–30</b><span>experts → one document</span></figcaption></figure><div class="flowpanel" data-flow="30 experts,structure,review,decision" data-gate="2"></div></div>
         <dl>
           <dt>Scope</dt><dd>Boards, CIOs and EU evaluation committees: ten minutes, no context, a decision to make.</dd>
           <dt>Built</dt><dd>A repeatable way to turn <b>20–30 experts of input</b> into one document that answers in the order it is asked: 100+ page tenders, executive dashboards, authored video walkthroughs ordered by impact against effort.</dd>
@@ -589,7 +589,7 @@ footer{padding:60px 0 80px;color:var(--dim);font-size:13px;border-top:1px solid 
           <dt>Scope</dt><dd>A weekly pipeline of about twenty people — design, motion, copy, translation, analytics — run as a functional lead.</dd>
           <dt>Built</dt><dd><b>Figma API and Airtable</b> production, 23 languages through CrowdIn, multilingual UTM tracking, custom style models so identity reproduces instead of drifting.</dd>
         </dl>
-        <div class="out">A day of manual work → an hour<a class="go" href="https://www.behance.net/gallery/254616323/Exness-one-design-system-23-languages" target="_blank" rel="noopener">Case →</a></div>
+        <div class="out">One design system, 23 languages<a class="go" href="https://www.behance.net/gallery/254616323/Exness-one-design-system-23-languages" target="_blank" rel="noopener">Case →</a></div>
       </article>
 
     </div>
@@ -846,7 +846,7 @@ document.querySelectorAll('.pcard').forEach(c=>c.addEventListener('pointermove',
     const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,class:'fl',role:'img'});
     const g=el('g',{class:'flow'});
     if(panel.classList.contains('wp')){
-      // GDSI: work-package structure, redrawn generically — no numbers, no partner wording
+      // Consultancy: work-package structure, redrawn generically — no numbers, no partner wording
       const cells=[['coord',6,10],['framework',84,10],['tech',176,10],['capacity',6,44],['impact',84,44],['uptake',176,44]];
       const w=[62,78,72,62,78,72];
       cells.forEach(([t,x,y],i)=>{
@@ -1121,7 +1121,7 @@ document.querySelectorAll('.pcard').forEach(c=>c.addEventListener('pointermove',
   const B=[['Real Madrid CF','via Exness'],['Cristiano Ronaldo','via Exness'],['Red Bull Racing','via Exness'],['Inter Milan','via Exness'],['WWF','via Exness'],
   ['Gartner','via Curvature'],['Cisco','via Curvature'],['Dell','via Curvature'],
   ['Uniswap','via Twigeo'],['Duolingo','via Twigeo'],['SoundCloud','via Twigeo'],['AVID','via Twigeo'],['Heatonist','via Twigeo'],['Swimply','via Twigeo'],
-  ['European Commission','via GDSI'],['European Parliament','via GDSI'],['Asian Development Bank','via GDSI'],['World Bank','via GDSI'],
+  ['European Commission','independent consultancy'],['European Parliament','independent consultancy'],['Asian Development Bank','independent consultancy'],['World Bank','independent consultancy'],
   ['DexTools','direct'],['Government of Kazakhstan','direct'],['LUKOIL','via Teploproekt'],['Gazprom','via Teploproekt'],['Katur Invest','via UECHM'],['Exness','eleven years in-house']];
   const mk=l=>l.map(([n,v])=>`<div class="chip">${n}<small>${v}</small></div>`).join('');
   const put=(id,l)=>{const e=document.getElementById(id); if(e) e.innerHTML=mk(l)+mk(l)};
